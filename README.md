@@ -2,7 +2,8 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2602.08321"><b>[📜 Original Paper]</b></a> •
-  <a href="TBD"><b>[🤗 Reproduced Dataset]</b></a>
+  <a href="https://huggingface.co/datasets/MiniByte-666/Dr.SCI"><b>[🤗 Reproduced Dataset]</b></a> •
+  <a href="https://github.com/MiniByte-666/Dr.SCI"><b>[💻 Reproduced Github]</b></a>
 </p>
 
 > **Disclaimer:** This is an **unofficial implementation** of the Dr. SCI framework introduced in  
@@ -272,7 +273,7 @@ with extra_info of the following format:
     "difficulty": difficulty  # [0.0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1.0] . Difficulty value
 }
 ```
-As mentioned above, I provide my reproduced data at [HuggingFace Repo](TBD). 
+As mentioned above, I provide my reproduced data at [HuggingFace Repo](https://huggingface.co/datasets/MiniByte-666/Dr.SCI). 
 
 ### Dr. SCI Post-Training (Reproducing Dr.SCI-4B's performance)
 
